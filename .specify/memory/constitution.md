@@ -1,55 +1,62 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 1.1.0 -> 1.1.1
+Modified principles:
+  - Coding Style (expanded details)
+Added sections: None
+Removed sections: None
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+  - .specify/templates/commands/*.md: ⚠ pending
+Follow-up TODOs:
+  - RATIFICATION_DATE: Original adoption date unknown
+-->
+# Calculator Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Be Accurate
+All results must be checked to be correct.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Keep it Clear
+Each button and feature should do one thing well and be easy to understand.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test Everything
+We must test all parts of the calculator to make sure they work correctly, now and in the future.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Make it Easy to Use
+The calculator should be simple, fast, and easy for anyone to use.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Write Clean Code
+Our code should be clean, simple, and easy for others to read and improve.
 
-### [PRINCIPLE_6_NAME]
+### VI. Be Fast
+The calculator must be quick and responsive, giving answers without delay.
 
+## How We Build
 
-[PRINCIPLE__DESCRIPTION]
+*   **Coding Style:**
+    *   Adhere to language-specific style guides (e.g., PEP8 for Python, ESLint for JavaScript).
+    *   Use consistent indentation (e.g., 4 spaces, no tabs).
+    *   Follow clear naming conventions for variables, functions, and classes (e.g., `camelCase`, `snake_case`, `PascalCase`).
+    *   Limit line length to improve readability (e.g., 100-120 characters).
+    *   Organize imports and code blocks logically.
+*   **Version Control:** Use Git for all code changes, with clear commit messages.
+*   **Documentation:** Document any tricky or important parts of the code.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Keeping it Good
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+*   **Code Review:** A teammate must review your code before it's added.
+*   **Automated Testing:** Tests should run automatically to catch bugs.
+*   **Bug Tracking:** Log all bugs in our issue tracker.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Our Rules
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+*   These are the rules for our project.
+*   To change these rules, the team must agree.
+*   Rule changes must be tracked and versioned.
+*   We'll check that we're following these rules regularly.
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.1 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date unknown | **Last Amended**: 2025-11-27
